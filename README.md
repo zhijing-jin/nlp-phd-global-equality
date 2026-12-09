@@ -390,6 +390,7 @@ Paper reading suggestions:
 8. [Academic Job Search: Negotiating Your Faculty Startup Package](https://career.ucsf.edu/sites/g/files/tkssra2771/f/UCSF OCPD Negotiating a Faculty Position-2019 Feb.pdf) by Bill Lindstaedt
 9. [Negotiating for a faculty position during COVID-19](https://career.ucsf.edu/negotiating-faculty-position-during-covid-19) from UCSF
 10. (Prof Elissa M. Redmiles@MPI) **Salary survey and Advice on CS Faculty Job Negotiation**. https://www.dropbox.com/s/iqwcxbes6p94uw6/faculty-cssecurity-advice.pdf?dl=0
+11. **Global Offer Comparison & Negotiation Tool**: [Tivrin Offer Compare](https://tivrin.com/tools/offer-compare) — Compare competing academic, research lab, or industry offers across USD, INR, AED, EUR, and GBP including equity schedules, 2026 local tax rules, and counter-offer scripts.
 
 
 
